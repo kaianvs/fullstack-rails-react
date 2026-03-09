@@ -21,7 +21,7 @@ class Users::SessionsController < Devise::SessionsController
       }, status: :ok
     else
       render json: {
-        message: "Couldn't fund an active session."
+        message: "Couldn't found an active session."
       }, status: :unauthorized
     end
   end
